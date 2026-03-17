@@ -23,7 +23,6 @@ It will respond with a JSON representation of a greeting, as the following listi
 
 You can customize the greeting with an optional `name` parameter in the query string, as
 the following listing shows:
-
 ====
 [source,text]
 ----
